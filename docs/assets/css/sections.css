@@ -36,7 +36,11 @@
 .hero__mark-dot { color: var(--cobalt); }
 
 .hero__title {
-  max-width: 14ch;   /* keeps the headline breaking into 2–3 strong lines */
+  max-width: none;   /* the <br> in the headline sets the 2-line split; narrow screens still wrap */
+  /* Largest size at which "Engineering the game" still fits on one line, on every screen,
+     so the headline is always 2 lines. That line is ~9x the font size on big screens and ~10x on
+     phones (the font draws wider when small), hence the extra 2rem taken off before dividing. */
+  font-size: min(9.5rem, calc((min(100vw, var(--max-width)) - 2 * var(--gutter) - 2rem) / 9.3));
 }
 
 .hero__sub {
