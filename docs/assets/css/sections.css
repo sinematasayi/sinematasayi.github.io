@@ -104,9 +104,9 @@
 .story__aside,
 .story__chapters { grid-column: 1 / -1; }
 
-/* Same size as the pillar labels ("01 / THE MAIN PROJECT") */
+/* Same size as the pillar labels ("01 / THE MAIN PROJECT"); cobalt like "Story" in the nav */
 .story__label {
-  color: var(--ink);
+  color: var(--cobalt);
   font-size: clamp(0.9375rem, 0.875rem + 0.2vw, 1.0625rem);   /* 15–17px */
   letter-spacing: 0.06em;
 }
